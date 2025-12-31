@@ -1,0 +1,109 @@
+:root {
+    --primary: #6366f1;
+    --danger: #ef4444;
+    --success: #22c55e;
+    --bg: #0f172a;
+    --glass: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Декор на фоне */
+.background-decor {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: var(--primary);
+    filter: blur(150px);
+    z-index: -1;
+    border-radius: 50%;
+}
+
+#game-container {
+    background: var(--glass);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 2rem;
+    border-radius: 2rem;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+}
+
+.screen { transition: all 0.3s ease; }
+.hidden { display: none; }
+
+h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+h1 span { color: var(--primary); }
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 2rem;
+}
+
+.stat-box {
+    background: rgba(0,0,0,0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    min-width: 80px;
+}
+
+.label { display: block; font-size: 0.8rem; opacity: 0.7; }
+.value { font-size: 1.5rem; font-weight: bold; }
+
+#country-name {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    min-height: 2.2rem;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.flag-card {
+    height: 120px;
+    background-image: url('img.freepik.com');
+    background-size: 740px auto;
+    border-radius: 1rem;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.flag-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    border-color: var(--primary);
+}
+
+.btn-main {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.feedback {
+    margin-top: 1rem;
+    height: 1.5rem;
+    font-weight: bold;
+}
